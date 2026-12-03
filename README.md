@@ -7,7 +7,7 @@ The library allows to easily create custom log entries from your application in 
 It is being used by nRF Connect and nRF Toolbox, that are available on Google Play.
 The logger may be used for debugging purposes, as LogCat is not always available.
 
-nRF Logger is available for Android 4.2.* and newer.
+nRF Logger is available for Android 4.1 (API 16) and newer.
 
 ## Documentation
 
@@ -15,16 +15,16 @@ API documentation is located [here](https://nordicsemi.github.io/nRF-Logger-API/
 
 ### Usage
 The nRF Logger API library is available on Maven Central repositories. 
-For Android Studio, add the following dependency to your component's *gradle.build.kts* file:
+For Android Studio, add the following dependency to your component's *build.gradle.kts* file:
 
-```Groovy
-implementation('no.nordicsemi.android:log:<version>')
+```kotlin
+implementation("no.nordicsemi.android:log:<version>")
 ```
 
 For easy integration with [Timber (5.0.1)](https://github.com/JakeWharton/timber), use this instead:
 
-```Groovy
-implementation('no.nordicsemi.android:log-timber:<version>')
+```kotlin
+implementation("no.nordicsemi.android:log-timber:<version>")
 ```
 
 If your project is NOT migrated to AndroidX, use version 2.2.0.
