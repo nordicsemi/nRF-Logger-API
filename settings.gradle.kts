@@ -38,7 +38,7 @@ dependencyResolutionManagement {
     versionCatalogs {
         // Use Nordic Gradle Version Catalog with common external libraries versions.
         create("libs") {
-            from("no.nordicsemi.gradle:version-catalog-min-sdk-21:3.2-1")
+            from("no.nordicsemi.gradle:version-catalog-min-sdk-21:3.4")
         }
     }
 }
