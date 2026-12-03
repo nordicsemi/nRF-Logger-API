@@ -6,3 +6,6 @@
 /build
 /key*
 *.gpg
+.claude
+.kotlin
+*.asc
